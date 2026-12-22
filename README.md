@@ -8,3 +8,7 @@
 - **完整报告**：[`report.md`](./report.md)（范围与方法说明 → 按地区时间线 → 按类型分类汇总 → 对中国出海企业的风险提示）
 
 说明：报告只记录"发生了什么"与商业影响，不对政策或行为的正当性做价值判断；每条事件标注了证实状态（已证实 / 单方面说法 / 背景）。
+
+## License
+
+MIT with an additional No-Claude restriction. See [LICENSE](LICENSE).
